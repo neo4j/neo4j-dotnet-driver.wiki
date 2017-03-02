@@ -3,6 +3,11 @@ Welcome to the neo4j-dotnet-driver wiki!
 
 [Recent releases] (https://github.com/neo4j/neo4j-dotnet-driver/releases)
 
+### Driver 1.2
+[Changelog] ()
+[Driver Documentation]
+[API Documentation] (Coming soon)
+
 ### Driver 1.1
 [Changelog] (https://github.com/neo4j/neo4j-dotnet-driver/wiki/1.1-changelog)  
 Neo4j Driver Documentation (Coming soon)  
