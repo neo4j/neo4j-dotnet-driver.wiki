@@ -11,7 +11,7 @@ For other open positions in Neo4j, please checkout our [official job page](https
 
 ### Driver 1.4
 [Changelog](https://github.com/neo4j/neo4j-dotnet-driver/wiki/1.4-changelog)  
-[Driver manual](https://neo4j.com/docs/developer-manual/3.3/drivers/)  
+[Driver manual](https://neo4j.com/docs/developer-manual/3.2/drivers/)  
 [API Documentation](https://neo4j.com/docs/api/dotnet-driver/1.4/)
 
 ### Driver 1.3
