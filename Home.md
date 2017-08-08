@@ -2,10 +2,7 @@
 Welcome to the neo4j-dotnet-driver wiki!
 
 [Recent release notes](https://github.com/neo4j/neo4j-dotnet-driver/releases)  
-[Releases via Nuget](https://www.nuget.org/packages/Neo4j.Driver/) 
-
-** _We are hiring_ **  
-We’re on the lookout for multi-language software engineers to build drivers together. We like the people who read wiki so when you read this line you are already half qualified. Please checkout out the job description for the [driver developer position](https://neo4j.com/jobs/software-engineer-database-drivers-malmo-sweden-london-uk/).  
+[Releases via Nuget](https://www.nuget.org/packages/Neo4j.Driver/)   
 
 For other open positions in Neo4j, please checkout our [official job page](https://neo4j.com/jobs/).
 
