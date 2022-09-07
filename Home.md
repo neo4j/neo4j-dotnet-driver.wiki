@@ -4,6 +4,9 @@ Welcome to the neo4j-dotnet-driver wiki!
 [Recent release notes](https://github.com/neo4j/neo4j-dotnet-driver/releases)  
 [Releases via Nuget](https://www.nuget.org/packages/Neo4j.Driver/) 
 
+### Driver 5.0
+[Changelog](https://github.com/neo4j/neo4j-dotnet-driver/wiki/5.0-Change-Log)
+
 ### Driver 4.4
 [Changelog](https://github.com/neo4j/neo4j-dotnet-driver/wiki/4.4-Change-Log)  
 [API Documentation](https://neo4j.com/docs/api/dotnet-driver/4.4)  
