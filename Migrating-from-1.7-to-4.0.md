@@ -1,6 +1,6 @@
 This page is for users who would like to migrate their 1.7 driver to 4.0.
 The following sections serve as a quick look at what have been added and/or changed in 4.0 .NET driver.
-
+For more details: [Driver Migration Guide](https://neo4j.com/docs/migration-guide/4.0/upgrade-driver/)
 #### What's New
 
 * Upcoming version is now named as 4.0.0 instead of 2.0.0 to better align with server versions.
